@@ -2,7 +2,7 @@
 
 **AI for Science & Engineering | Scientific Computing | Sustainable Energy**
 
-🌐 [Personal Website](https://asionm.github.io/) · 🔬 [ResearchGate](https://www.researchgate.net/profile/Weizong-Lai)
+🌐 [Personal Website](https://asionm.github.io/) · 🔬 [ResearchGate](https://www.researchgate.net/profile/Weizong-Lai)  · 📝 [CSDN](https://blog.csdn.net/weixin_51735061)
 
 ---
 
